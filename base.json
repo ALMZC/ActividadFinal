@@ -1,0 +1,23 @@
+{
+    "libros": [
+        {
+            "nombre": "El principito",
+            "autor": "Valentin",
+            "editorial": "Metropolitana estudios"
+        }
+    ],
+    "carros": [
+        {
+            "modelo": "BMW",
+            "color": "rojo",
+            "año": "2020"
+        }
+    ],
+    "perros": [
+        {
+            "raza": "Poomerania",
+            "tamaño": "Pequeño",
+            "color": "Cafe"
+        }
+    ]
+}
